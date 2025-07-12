@@ -1,1 +1,3 @@
-Welcome to the estudos-logica-com-java wiki!
+## Bem vindos!!😊
+
+#### Aproveitem a lista de exercícios para praticar lógica de programação, bom estudo!💪
