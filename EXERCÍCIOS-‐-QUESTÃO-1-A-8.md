@@ -1,6 +1,6 @@
 # LÓGICA DE PROGRAMAÇÃO COM JAVA: EXERCÍCIOS
 
- Questão 1: Olá, mundo!
+ Questão 1: Olá, mundo!<BR>
  Faça umprograma que mostre a mensagem "Olá, mundo!" na tela.
 
  Questão 2: Número Informado
